@@ -1,8 +1,7 @@
 
 const canvas = document.getElementById("gameCanvas");
 const ctx = canvas.getContext("2d");
-
-/ 
+ 
 const road = { width : 300, x:(canvas.width - 300)/2};
 
 
@@ -12,7 +11,7 @@ function drawBackground(){ctx.fillStyle ="#080b19";
 function drawRoad() {ctx.fillStyle = "#11172b";
     ctx.fillRect(road.x,0,road.width,canvas.height);
 
-ctx.fillStyle == "#21e6f5";
+ctx.fillStyle = "#21e6f5";
 ctx.fillRect(road.x,0,3,canvas.height);
 ctx.fillRect(road.x + road.width - 3,0,3, canvas.height);}
  
