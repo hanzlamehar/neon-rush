@@ -27,3 +27,14 @@ I fixed a small problem with the traffic car's headlights too.
 It was a good learning day. I understood a little more about how traffic movement and collisions work in a game.
 Next  I will continue improving the lives system and work on the Game Over screen.
 Day 2 --- 9,12,26
+
+
+
+### Day 3 completed
+
+Didn't get much time today, so kept it small.
+
+Added a basic levels system so the game actually moves forward instead of staying on the same run forever. Also added random car spawning — right now it's pretty simple so I'll continue the developement tomorrow.
+Day 3 --- 10,12,26
+
+
